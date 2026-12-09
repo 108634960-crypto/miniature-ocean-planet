@@ -2,6 +2,8 @@
 
 一颗可以在浏览器里把玩的低多边形三维海洋星球，单个 HTML 文件，基于 [Three.js](https://threejs.org/)。
 
+**在线体验：<https://108634960-crypto.github.io/miniature-ocean-planet/>**
+
 灵感来自 [whisper-creater/miniature-ocean-earth](https://github.com/whisper-creater/miniature-ocean-earth)。
 
 ## 玩法
